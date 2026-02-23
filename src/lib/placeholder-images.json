@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "Abstract background for hero banner",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMHRlY2h8ZW58MHx8fHwxNzcxODUyODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract tech"
+    },
+    {
+      "id": "product-1",
+      "description": "Modern wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFkcGhvbmVzfGVufDB8fHx8MTc3MTg2NDc1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "product-2",
+      "description": "Sleek and powerful smartphone",
+      "imageUrl": "https://images.unsplash.com/photo-1522125670776-3c7abb882bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydHBob25lfGVufDB8fHx8MTc3MTgxOTM3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone"
+    },
+    {
+      "id": "product-3",
+      "description": "High-performance mechanical keyboard",
+      "imageUrl": "https://images.unsplash.com/photo-1555532538-dcdbd01d373d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2V5Ym9hcmR8ZW58MHx8fHwxNzcxODc2MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "keyboard"
+    },
+    {
+      "id": "product-4",
+      "description": "Smartwatch with fitness tracking",
+      "imageUrl": "https://images.unsplash.com/photo-1725137801173-1698d4cca0cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnR3YXRjaHxlbnwwfHx8fDE3NzE4NTA2MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "product-5",
+      "description": "Ergonomic wireless mouse",
+      "imageUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3VzZXxlbnwwfHx8fDE3NzE4ODc5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mouse"
+    },
+    {
+      "id": "product-6",
+      "description": "4K Ultra HD Monitor",
+      "imageUrl": "https://images.unsplash.com/photo-1547119957-637f8679db1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb25pdG9yfGVufDB8fHx8MTc3MTc2Njc1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "monitor"
+    },
+    {
+      "id": "product-7",
+      "description": "Stylish modern t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1746899603380-ecd8c73591c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0LXNoaXJ0fGVufDB8fHx8MTc3MTg4Nzk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "t-shirt"
+    },
+    {
+      "id": "product-8",
+      "description": "Comfortable running shoes",
+      "imageUrl": "https://images.unsplash.com/photo-1579338559194-a162d19bf842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbmVha2Vyc3xlbnwwfHx8fDE3NzE4NTU0MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneakers"
+    },
+    {
+      "id": "product-9",
+      "description": "Smart coffee maker",
+      "imageUrl": "https://images.unsplash.com/photo-1565452344518-47faca79dc69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NzE4NTgxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee maker"
+    },
+    {
+      "id": "product-10",
+      "description": "Robot vacuum cleaner",
+      "imageUrl": "https://images.unsplash.com/photo-1590164409291-450e859ccb87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb2JvdCUyMHZhY3V1bXxlbnwwfHx8fDE3NzE4NDMzMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot vacuum"
+    },
+    {
+      "id": "product-11",
+      "description": "Yoga mat",
+      "imageUrl": "https://images.unsplash.com/photo-1624651208388-f8726eace8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx5b2dhJTIwbWF0fGVufDB8fHx8MTc3MTg0NTAyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    },
+    {
+      "id": "product-12",
+      "description": "Vitamin C serum",
+      "imageUrl": "https://images.unsplash.com/photo-1580870069867-74c57ee1bb07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2tpbmNhcmV8ZW58MHx8fHwxNzcxODg3OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare"
+    },
+    {
+      "id": "category-tech",
+      "description": "Tech category image",
+      "imageUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNofGVufDB8fHx8MTc3MTg4Nzk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech"
+    },
+    {
+      "id": "category-moda",
+      "description": "Fashion category image",
+      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXNoaW9ufGVufDB8fHx8MTc3MTg4Nzk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion"
+    },
+    {
+      "id": "category-casa",
+      "description": "Home category image",
+      "imageUrl": "https://images.unsplash.com/photo-1618221639244-c1a8502c0eb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob21lJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcxODg3OTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home interior"
+    },
+    {
+      "id": "category-saude",
+      "description": "Health category image",
+      "imageUrl": "https://images.unsplash.com/photo-1687436874174-977fdd9e2cb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoJTIwd2VsbG5lc3N8ZW58MHx8fHwxNzcxODg2MjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health wellness"
+    }
+  ]
 }
